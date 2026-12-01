@@ -18,7 +18,10 @@ Already have a design doc? Try `/egm-review design.md`. For example, if you’re
 
 EGM works on its own inside DSH. You don’t need any other plugins. The commands were verified on DSH `0.2.2-alpha.3`. For Goldfish reviews, use a preset that exposes DSH’s built-in `subagent` tool with fresh conversations. [How reviews run in DSH](upstream/docs/deepseek-harness.md)
 
-## The seven commands
+## Commands
+
+Use `/egm-lite` for the lightweight five-step review workflow on small changes.
+
 
 | Command | When to use it |
 | --- | --- |

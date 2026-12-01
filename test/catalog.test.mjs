@@ -4,7 +4,7 @@ import { join } from 'node:path'
 import test from 'node:test'
 import { apply, inject, name } from '../index.js'
 
-test('registers seven explicit EGM commands with local reviewer resources', async () => {
+test('registers eight explicit EGM commands with local reviewer resources', async () => {
   assert.deepEqual(inject, ['skills'])
   let provider
   apply({ skills: { registerProvider: factory => { provider = factory() } } })
@@ -12,7 +12,7 @@ test('registers seven explicit EGM commands with local reviewer resources', asyn
   const candidates = await provider.list()
   assert.deepEqual(candidates.map(skill => skill.name), [
     'egm-bootstrap', 'egm-brainstorm', 'egm-draft', 'egm-drift-report',
-    'egm-resolve', 'egm-review', 'egm-review-loop',
+    'egm-lite', 'egm-resolve', 'egm-review', 'egm-review-loop',
   ])
   for (const candidate of candidates) {
     const skill = await provider.get(candidate)
